@@ -2,7 +2,7 @@
 * Partie 1: Partie graphique, grâce aux interactions utilisateurs nous allons acquérir des données
 * Partie 2: Traitement et apprentissage avec les données acquises
 * Partie 3: Restitution des informations, indiqué à l'utilisateur s'il a trop bu ou non
-* * Possibilité de présenter un graphique de l'état d'ébriété d'un utilisateur durant le mois
+(Possibilité de présenter un graphique de l'état d'ébriété d'un utilisateur durant le mois)
 
 # Technologies utilisées
 ## Frontend
