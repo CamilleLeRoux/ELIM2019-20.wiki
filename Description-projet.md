@@ -13,6 +13,10 @@ En ce qui concerne l'hébergement des données nous pensons utilisé un outil te
 ## Backend 
 Pour traité les données nous utiliserons directement Flutter qui permet aussi de faire de l’algorithmie simple avec les données que l'ont pourra récupérée grace a ses plugins. 
 
+# GUI
+
+![GUI1](https://github.com/CamilleLeRoux/ELIM2019-20/blob/master/GUI1.jpg)
+
 # Organisation du projet 
 ## Sprint 1
 Pour le premier sprint nous souhaitons mettre en place une application basique. L'utilisateur pourra paramétrer son application, entré son prénom, l'horaire de sa soirée, le téléphone d'un ami ainsi que son adresse. Durant l'horaire indiqué l'utilisateur pourra lancer un test qui est celui de réécrire une phrase proposée. Les données seront stockées.
