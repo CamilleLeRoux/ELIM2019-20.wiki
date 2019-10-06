@@ -16,6 +16,10 @@ Pour traité les données nous utiliserons directement Flutter qui permet aussi 
 # GUI
 
 ![GUI1](https://github.com/CamilleLeRoux/ELIM2019-20/blob/master/GUI1.jpg)
+![GUI2](https://github.com/CamilleLeRoux/ELIM2019-20/blob/master/GUI2.jpg)
+![GUI3](https://github.com/CamilleLeRoux/ELIM2019-20/blob/master/GUI3.jpg)
+
+Notre GUI sera couplée avec notre programme d'acquisition de mesures et collecte de données puisque Flutter permet de faire les deux facilement et proprement comme expliqué précédemment.
 
 # Organisation du projet 
 ## Sprint 1
