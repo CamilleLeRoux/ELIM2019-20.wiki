@@ -9,9 +9,9 @@
 Nous avons choisi d’utiliser la technologie Flutter. En effet Flutter est facile à prendre en main et elle permet d’accéder facilement aux capteurs grâce à des plugins. De plus notre application ayant une interaction importante avec les utilisateurs, l’interface doit être soigné ce qui est facile grâce à Flutter. 
 Etant donné que Flutter permet de développer une application sur IOS et Android cela permet d'atteindre un public plus large à moindre coût. C'est un framework simple d'accès pour le développement ce qui est aussi intéressant.
 ## Hébergement des données/serveur 
-En ce qui concerne l'hébergement des données nous pensons utilisé un outil tel que alwaysdata qui est un serveur en ligne gratuit. Ce serveur permet de créer une API pour accéder aux données. 
+En ce qui concerne l'hébergement des données nous pensons utilisé un outil tel que alwaysdata qui est un serveur en ligne gratuit. Ce serveur permet de créer une API pour accéder aux données. Ou firebase qui permet un accés simple et rapide aux données.
 ## Backend 
-Pour traité les données nous souhaitons utilisé blabla
+Pour traité les données nous utiliserons directement Flutter qui permet aussi de faire de l’algorithmie simple avec les données que l'ont pourra récupérée grace a ses plugins. 
 
 # Organisation du projet 
 ## Sprint 1
